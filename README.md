@@ -43,6 +43,8 @@ en la Mali-G31. Puedes subir la calidad de efectos en
 shadowmap y MSAA quedan desactivados, sin probar en la Mali.
 ROCKNIX sin probar.
 
+Nota v5: probado en RG40XX H/Knulli; B confirma en menús y diálogos.
+
 ## 🛠️ Cómo se ha hecho
 
 Compilación aarch64 nativa, gl4es, parches de controles y texturas,
