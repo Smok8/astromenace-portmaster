@@ -1,0 +1,37 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "desc": "AstroMenace 1.4.3 POC v5: shmup espacial 3D con 15 misiones y taller de nave, menus en espanol, 640x480, gl4es. v5: menu sin deformar (texturas 2D originales, 3D a 512), Aceptar en dialogos de pausa/salida con mando. Experimental.",
+    "genres": [
+      "shmup",
+      "action"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Listo para jugar. Stick izq cursor/nave, A confirmar/disparo secundario, B atras/disparo principal, Start pausa.",
+    "porter": [
+      "Smok"
+    ],
+    "reqs": [
+      "analog_1"
+    ],
+    "rtr": true,
+    "runtime": null,
+    "title": "AstroMenace"
+  },
+  "items": [
+    "AstroMenace.sh",
+    "astromenace"
+  ],
+  "items_opt": [],
+  "name": "astromenace-portmaster-v5.zip",
+  "version": 4
+}
